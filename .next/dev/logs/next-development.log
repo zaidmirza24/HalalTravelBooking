@@ -1,0 +1,104 @@
+[00:00:03.486] Server  LOG      ✓ Ready in 2.5s
+[00:00:17.242] Server  LOG      ○ Compiling / ...
+[00:00:23.130] Browser LOG     [API Request] GET /data/hotels
+[00:00:23.130] Browser LOG     [API Request] GET /data/hotels
+[00:00:23.714] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:00:23.751] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:00:25.480] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:00:25.594] Browser LOG     [API Response] 200 /data/hotels
+[00:00:26.054] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:00:26.535] Browser LOG     [API Response] 200 /data/hotels
+[00:00:43.580] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:00:43.602] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:00:43.752] Browser LOG     [API Request] GET /data/hotels
+[00:00:43.752] Browser LOG     [API Request] GET /data/hotels
+[00:00:44.072] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:00:44.254] Browser LOG     [API Response] 200 /data/hotels
+[00:00:44.730] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:00:45.662] Browser LOG     [API Response] 200 /data/hotels
+[00:04:56.999] Browser LOG     [API Request] GET /hotel/lp1c6a6
+[00:04:56.999] Browser LOG     [API Request] GET /data/reviews
+[00:04:56.999] Browser LOG     [API Request] POST /rates
+[00:04:57.441] Server  LOG     ✅ LiteAPI SDK initialized successfully
+[00:04:57.470] Server  LOG     💰 Fetching rates for hotels: {}
+[00:04:57.718] Server  LOG     [LiteAPI Request] "GET" "/data/reviews"
+[00:04:58.361] Server  LOG     [LiteAPI Response] 200 "/data/reviews"
+[00:04:58.474] Browser LOG     [API Response] 200 /data/reviews
+[00:04:58.813] Server  LOG     🏨 Fetching hotel details for ID: "lp1c6a6"
+[00:04:59.927] Browser LOG     [API Response] 200 /rates
+[00:05:00.571] Browser LOG     [API Response] 200 /hotel/lp1c6a6
+[00:05:00.572] Browser WARN    MUI Grid: The `item` prop has been removed and is no longer necessary. You can safely remove it.
+
+[00:05:00.572] Browser WARN    MUI Grid: The `xs` prop has been removed. See https://mui.com/material-ui/migration/upgrade-to-grid-v2/ for migration instructions.
+
+[00:05:00.572] Browser WARN    MUI Grid: The `lg` prop has been removed. See https://mui.com/material-ui/migration/upgrade-to-grid-v2/ for migration instructions.
+
+[00:05:00.572] Browser WARN    MUI Grid: The `sm` prop has been removed. See https://mui.com/material-ui/migration/upgrade-to-grid-v2/ for migration instructions.
+
+[00:05:00.572] Browser WARN    MUI Grid: The `md` prop has been removed. See https://mui.com/material-ui/migration/upgrade-to-grid-v2/ for migration instructions.
+
+[00:10:05.740] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:10:05.773] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:10:05.817] Browser LOG     [API Request] GET /data/hotels
+[00:10:05.818] Browser LOG     [API Request] GET /data/hotels
+[00:10:06.110] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:10:06.227] Browser LOG     [API Response] 200 /data/hotels
+[00:10:06.899] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:10:07.008] Browser LOG     [API Response] 200 /data/hotels
+[00:11:50.922] Server  LOG     [LiteAPI Request] "GET" "/data/reviews"
+[00:11:50.952] Server  LOG     💰 Fetching rates for hotels: {}
+[00:11:51.009] Server  LOG     🏨 Fetching hotel details for ID: "lp1c1f2"
+[00:11:51.016] Browser LOG     [API Request] GET /hotel/lp1c1f2
+[00:11:51.016] Browser LOG     [API Request] GET /data/reviews
+[00:11:51.016] Browser LOG     [API Request] POST /rates
+[00:11:53.517] Server  LOG     [LiteAPI Response] 200 "/data/reviews"
+[00:11:54.452] Browser LOG     [API Response] 200 /hotel/lp1c1f2
+[00:11:54.452] Browser LOG     [API Response] 200 /data/reviews
+[00:12:01.244] Browser LOG     [API Response] 200 /rates
+[00:12:53.986] Server  LOG     [LiteAPI Request] "GET" "/data/reviews"
+[00:12:54.011] Browser LOG     [API Request] GET /data/reviews
+[00:12:54.756] Server  LOG     [LiteAPI Response] 200 "/data/reviews"
+[00:12:55.976] Browser LOG     [API Response] 200 /data/reviews
+[00:17:34.513] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:17:34.598] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:17:34.610] Browser LOG     [API Request] GET /data/hotels
+[00:17:34.610] Browser LOG     [API Request] GET /data/hotels
+[00:17:35.101] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:17:35.219] Browser LOG     [API Response] 200 /data/hotels
+[00:17:35.919] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:17:36.025] Browser LOG     [API Response] 200 /data/hotels
+[00:17:41.800] Browser LOG     [API Request] GET /hotels
+[00:17:42.191] Server  LOG     🔍 Searching hotels with params: {}
+[00:17:46.580] Browser LOG     [API Response] 200 /hotels
+[00:17:46.580] Browser LOG     [Search] Using API data: 50 hotels
+[00:17:46.580] Browser LOG     [2;38;2;124;124;124m%s[0m [Search] Using API data: 50 hotels
+[00:17:47.351] Server  LOG     💰 Fetching rates for hotels: {}
+[00:17:47.385] Server  LOG     [LiteAPI Request] "GET" "/data/reviews"
+[00:17:47.417] Browser LOG     [API Request] GET /hotel/lp19d4c
+[00:17:47.417] Browser LOG     [API Request] GET /data/reviews
+[00:17:47.417] Browser LOG     [API Request] POST /rates
+[00:17:47.474] Server  LOG     🏨 Fetching hotel details for ID: "lp19d4c"
+[00:17:48.056] Server  LOG     [LiteAPI Response] 200 "/data/reviews"
+[00:17:48.167] Browser LOG     [API Response] 200 /data/reviews
+[00:17:52.548] Browser LOG     [API Response] 200 /hotel/lp19d4c
+[00:17:52.548] Browser LOG     [Search] Using API data: 50 hotels
+[00:17:52.548] Browser LOG     [2;38;2;124;124;124m%s[0m [Search] Using API data: 50 hotels
+[00:17:52.548] Browser LOG     [API Response] 200 /rates
+[00:18:34.365] Server  LOG     🔍 Searching hotels with params: {}
+[00:18:34.485] Browser LOG     [API Request] GET /hotels
+[00:18:37.244] Browser LOG     [API Response] 200 /hotels
+[00:18:37.244] Browser LOG     [Search] Using API data: 50 hotels
+[00:18:37.244] Browser LOG     [2;38;2;124;124;124m%s[0m [Search] Using API data: 50 hotels
+[00:19:05.932] Server  LOG     🔍 Searching hotels with params: {}
+[00:19:05.969] Browser LOG     [API Request] GET /hotels
+[00:19:11.770] Browser LOG     [API Response] 200 /hotels
+[00:19:11.770] Browser LOG     [Search] Using API data: 50 hotels
+[00:19:11.770] Browser LOG     [2;38;2;124;124;124m%s[0m [Search] Using API data: 50 hotels
+[00:22:09.064] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:22:09.163] Server  LOG     [LiteAPI Request] "GET" "/data/hotels"
+[00:22:09.180] Browser LOG     [API Request] GET /data/hotels
+[00:22:09.180] Browser LOG     [API Request] GET /data/hotels
+[00:22:09.686] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:22:09.869] Browser LOG     [API Response] 200 /data/hotels
+[00:22:11.307] Server  LOG     [LiteAPI Response] 200 "/data/hotels"
+[00:22:12.516] Browser LOG     [API Response] 200 /data/hotels
